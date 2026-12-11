@@ -1,6 +1,6 @@
 # Vibe Analyst Book Website
 
-Single-book React/Vite website for **Vibe Analyst: How Non-Technical Professionals Use AI Agents to Double Their Output** by Arjun Pardasani.
+Single-book React/Vite website for **Vibe Analbbbvhkv. yst: How Non-Technical Professionals Use AI Agents to Double Their Output** by Arjun Pardasani.
 
 ## Run locally
 
