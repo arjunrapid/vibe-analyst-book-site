@@ -4,7 +4,7 @@ Single-book React/Vite website for **Vibe Analbbbvhkv. yst: How Non-Technical Pr
 
 ## Run locally
 
-This environment does not have a global `npm`, so commands can be run with the local npm bootstrap from the workspace root:
+This environment does not have a global `npm`, so commands can bevhvhvhv b hvhvhvhvhvvvb  run with the local npm bootstrap from the workspace root:
 
 ```bash
 cd "/Users/devipardasani/Documents/New project 2/vibe-analyst-book-site"
